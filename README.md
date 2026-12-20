@@ -20,7 +20,7 @@ It is built using **Vite**, **React**, and **Supabase** for authentication and d
 - **Version Control**: Git & GitHub  
 
 ## Contributors
-- [Dandu Asrith](https://github.com/asrith-306/)
-- [Himangi Agrawal](https://github.com/himangi05)
-- [Tanmayi Bijjala](https://github.com/Tanmayi-186)
-- [Anumula Srihitha Sowgandhi](https://github.com/SrihithaSowgandhi)
+- [Harshitha Ambavarapu](https://github.com/Harshitha-Ambavarapu/)
+- [Sree Geetanjali](https://github.com/anjaliiz27)
+
+- [Sathvika](https://github.com/Sathvika1809)

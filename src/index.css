@@ -1,0 +1,349 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+Color Scheme: Soft Professional Palette with Teal, Coral, and Sage
+*/
+
+@layer base {
+  :root {
+    /* Base Colors - Light Mode */
+    --background: 210 20% 97%; /* #F2F4F6 to #EDF2F7 gradient base */
+    --foreground: 210 25% 24%; /* #2C3847 - Headings */
+
+    /* Card Colors */
+    --card: 210 20% 98%; /* #FAFBFC */
+    --card-foreground: 210 20% 30%; /* #4A5568 - Body Text */
+
+    /* Popover Colors */
+    --popover: 210 20% 98%;
+    --popover-foreground: 210 20% 30%;
+
+    /* Primary - Teal/Cyan (#4A9FBE) */
+    --primary: 195 45% 52%; /* #4A9FBE */
+    --primary-foreground: 0 0% 100%;
+    --primary-glow: 195 45% 62%; /* #6BB3CF - Primary Light */
+    --primary-hover: 195 45% 42%; /* #3A7C96 - Primary Hover */
+
+    /* Secondary - Coral/Rose (#D97B7B) */
+    --secondary: 0 50% 67%; /* #D97B7B */
+    --secondary-foreground: 0 0% 100%;
+    --secondary-hover: 0 45% 60%; /* #C66A6A */
+    --secondary-light: 0 55% 75%; /* #E59595 */
+
+    /* Muted Colors */
+    --muted: 210 15% 92%; /* #EDF2F7 */
+    --muted-foreground: 210 15% 47%; /* #6B7A8F - Neutral */
+
+    /* Accent - Sage Green (#5FA889) */
+    --accent: 158 30% 52%; /* #5FA889 */
+    --accent-foreground: 0 0% 100%;
+    --accent-glow: 158 35% 62%; /* #7DBFA0 - Accent Light */
+    --accent-hover: 158 30% 42%; /* #4D8A6F */
+
+    /* Success Color - Same as Accent */
+    --success: 158 30% 52%; /* #5FA889 */
+    --success-foreground: 0 0% 100%;
+    --success-light: 158 35% 85%; /* #D9EDE5 */
+    --success-text: 158 30% 35%; /* #3A6B56 */
+
+    /* Destructive/Warning Colors */
+    --destructive: 0 50% 67%; /* #D97B7B - using secondary */
+    --destructive-foreground: 0 0% 100%;
+    --warning-light: 0 30% 93%; /* #F5E3E3 */
+    --warning-text: 0 30% 42%; /* #8A4A4A */
+
+    /* Border & Input */
+    --border: 210 15% 87%; /* #D8DEE6 */
+    --input: 210 15% 87%;
+    --ring: 195 45% 52%; /* Primary color for focus */
+
+    /* Links */
+    --link: 195 45% 52%; /* #4A9FBE */
+    --link-hover: 195 45% 42%; /* #3A7C96 */
+
+    /* Neutral Palette */
+    --neutral: 210 15% 47%; /* #6B7A8F */
+    --neutral-dark: 210 15% 38%; /* #556070 */
+    --neutral-light: 210 15% 62%; /* #8A99AA */
+
+    /* Star Rating */
+    --star-rating: 43 60% 58%; /* #D4A855 */
+
+    /* Radius */
+    --radius: 0.75rem;
+
+    /* Gradients - Light Mode */
+    --gradient-primary: linear-gradient(to right, hsl(195 45% 52%), hsl(195 50% 55%));
+    --gradient-hero: linear-gradient(to bottom right, hsl(195 45% 52%), hsl(195 48% 54%), hsl(158 30% 52%));
+    --gradient-feature: linear-gradient(to top right, hsl(158 30% 52%), hsl(177 35% 52%), hsl(195 45% 52%));
+    --gradient-body: linear-gradient(to bottom right, hsl(210 20% 97%), hsl(210 15% 95%), hsl(195 15% 95%));
+    --gradient-card: linear-gradient(180deg, hsl(210 20% 98%), hsl(210 15% 96%));
+    --gradient-section: linear-gradient(to right, hsl(210 15% 95%), hsl(195 15% 95%));
+
+    /* Shadows - Light Mode */
+    --shadow-sm: 0 1px 2px 0 hsl(210 25% 24% / 0.05);
+    --shadow-md: 0 4px 6px -1px hsl(210 25% 24% / 0.1), 0 2px 4px -2px hsl(210 25% 24% / 0.1);
+    --shadow-lg: 0 10px 15px -3px hsl(210 25% 24% / 0.1), 0 4px 6px -4px hsl(210 25% 24% / 0.1);
+    --shadow-xl: 0 20px 25px -5px hsl(210 25% 24% / 0.1), 0 8px 10px -6px hsl(210 25% 24% / 0.1);
+    --shadow-glow: 0 0 40px hsl(195 45% 52% / 0.3);
+    --shadow-glow-accent: 0 0 40px hsl(158 30% 52% / 0.3);
+    --shadow-button-hover: 0 4px 12px hsl(195 45% 52% / 0.25);
+
+    /* Focus States */
+    --focus-primary: 0 0 0 3px hsl(195 45% 52% / 0.3);
+    --focus-success: 0 0 0 3px hsl(158 30% 52% / 0.3);
+    --focus-warning: 0 0 0 3px hsl(0 50% 67% / 0.3);
+
+    /* Transitions */
+    --transition-base: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-smooth: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+
+    /* Sidebar */
+    --sidebar-background: 210 20% 98%;
+    --sidebar-foreground: 210 20% 30%;
+    --sidebar-primary: 195 45% 52%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 210 15% 92%;
+    --sidebar-accent-foreground: 210 20% 30%;
+    --sidebar-border: 210 15% 87%;
+    --sidebar-ring: 195 45% 52%;
+  }
+
+  .dark {
+    /* Base Colors - Dark Mode */
+    --background: 215 30% 12%; /* #1A2332 */
+    --foreground: 210 20% 92%; /* #E5E9EF - Headings */
+
+    /* Card Colors */
+    --card: 215 25% 16%; /* #242D3C */
+    --card-foreground: 210 15% 85%; /* #D1D8E0 - Body Text */
+
+    /* Popover Colors */
+    --popover: 215 25% 14%;
+    --popover-foreground: 210 15% 85%;
+
+    /* Primary - Lighter Teal for Dark Mode (#6BB3CF) */
+    --primary: 195 45% 62%; /* #6BB3CF */
+    --primary-foreground: 215 30% 12%;
+    --primary-glow: 195 45% 72%; /* #8AC5DC */
+    --primary-hover: 195 45% 52%; /* #4A9FBE */
+
+    /* Secondary - Lighter Coral for Dark Mode (#E59595) */
+    --secondary: 0 55% 75%; /* #E59595 */
+    --secondary-foreground: 215 30% 12%;
+    --secondary-hover: 0 50% 67%; /* #D97B7B */
+    --secondary-light: 0 60% 82%; /* #F0ADAD */
+
+    /* Muted Colors */
+    --muted: 215 20% 20%; /* Darker muted bg */
+    --muted-foreground: 210 15% 62%; /* #8A99AA */
+
+    /* Accent - Lighter Sage for Dark Mode (#7DBFA0) */
+    --accent: 158 35% 62%; /* #7DBFA0 */
+    --accent-foreground: 0 0% 100%;
+    --accent-glow: 158 35% 72%; /* #9BCFB8 */
+    --accent-hover: 158 30% 52%; /* #5FA889 */
+
+    /* Success Color */
+    --success: 158 35% 62%; /* #7DBFA0 */
+    --success-foreground: 0 0% 100%;
+    --success-light: 158 25% 25%; /* #2A4D40 */
+    --success-text: 158 35% 75%; /* #B8E6D5 */
+
+    /* Destructive/Warning Colors */
+    --destructive: 0 55% 75%; /* #E59595 */
+    --destructive-foreground: 0 0% 100%;
+    --warning-light: 0 20% 25%; /* #4D3333 */
+    --warning-text: 0 40% 82%; /* #E8C0C0 */
+
+    /* Border & Input */
+    --border: 215 20% 25%; /* #3A4555 */
+    --input: 215 20% 20%;
+    --ring: 195 45% 62%; /* Primary color for focus */
+
+    /* Links */
+    --link: 195 45% 62%; /* #6BB3CF */
+    --link-hover: 195 45% 72%; /* #8AC5DC */
+
+    /* Neutral Palette */
+    --neutral: 210 15% 62%; /* #8A99AA */
+    --neutral-dark: 210 15% 47%; /* #6B7A8F */
+    --neutral-light: 210 15% 72%; /* #A3B1C2 */
+
+    /* Star Rating */
+    --star-rating: 43 60% 58%; /* #D4A855 */
+
+    /* Gradients - Dark Mode */
+    --gradient-primary: linear-gradient(to right, hsl(195 45% 62%), hsl(195 50% 55%));
+    --gradient-hero: linear-gradient(to bottom right, hsl(195 50% 55%), hsl(195 45% 62%), hsl(158 35% 62%));
+    --gradient-feature: linear-gradient(to top right, hsl(158 35% 62%), hsl(177 40% 60%), hsl(195 45% 62%));
+    --gradient-body: linear-gradient(to bottom right, hsl(215 30% 12%), hsl(215 25% 14%), hsl(215 30% 12%));
+    --gradient-card: linear-gradient(180deg, hsl(215 25% 16%), hsl(215 25% 18%));
+    --gradient-section: linear-gradient(to right, hsl(215 25% 16%), hsl(215 30% 12%));
+
+    /* Shadows - Dark Mode */
+    --shadow-sm: 0 1px 2px 0 hsl(0 0% 0% / 0.2);
+    --shadow-md: 0 4px 6px -1px hsl(0 0% 0% / 0.3), 0 2px 4px -2px hsl(0 0% 0% / 0.2);
+    --shadow-lg: 0 10px 15px -3px hsl(0 0% 0% / 0.4), 0 4px 6px -4px hsl(0 0% 0% / 0.3);
+    --shadow-xl: 0 20px 25px -5px hsl(0 0% 0% / 0.5), 0 8px 10px -6px hsl(0 0% 0% / 0.4);
+    --shadow-glow: 0 0 40px hsl(195 45% 62% / 0.4);
+    --shadow-glow-accent: 0 0 40px hsl(158 35% 62% / 0.4);
+    --shadow-button-hover: 0 4px 12px hsl(195 45% 62% / 0.35);
+
+    /* Focus States - Same opacity for dark mode */
+    --focus-primary: 0 0 0 3px hsl(195 45% 62% / 0.3);
+    --focus-success: 0 0 0 3px hsl(158 35% 62% / 0.3);
+    --focus-warning: 0 0 0 3px hsl(0 55% 75% / 0.3);
+
+    /* Sidebar */
+    --sidebar-background: 215 25% 14%;
+    --sidebar-foreground: 210 20% 90%;
+    --sidebar-primary: 195 45% 62%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 215 20% 20%;
+    --sidebar-accent-foreground: 210 20% 90%;
+    --sidebar-border: 215 20% 25%;
+    --sidebar-ring: 195 45% 62%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    background: var(--gradient-body);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-bold tracking-tight;
+    color: hsl(var(--foreground));
+  }
+
+  a {
+    color: hsl(var(--link));
+    transition: var(--transition-base);
+  }
+
+  a:hover {
+    color: hsl(var(--link-hover));
+  }
+}
+
+@layer utilities {
+  .gradient-primary {
+    background: var(--gradient-primary);
+  }
+
+  .gradient-hero {
+    background: var(--gradient-hero);
+  }
+
+  .gradient-feature {
+    background: var(--gradient-feature);
+  }
+
+  .gradient-card {
+    background: var(--gradient-card);
+  }
+
+  .gradient-section {
+    background: var(--gradient-section);
+  }
+
+  .shadow-glow {
+    box-shadow: var(--shadow-glow);
+  }
+
+  .shadow-glow-accent {
+    box-shadow: var(--shadow-glow-accent);
+  }
+
+  .shadow-button-hover {
+    box-shadow: var(--shadow-button-hover);
+  }
+
+  .transition-base {
+    transition: var(--transition-base);
+  }
+
+  .transition-smooth {
+    transition: var(--transition-smooth);
+  }
+
+  /* Focus Utilities */
+  .focus-primary:focus {
+    box-shadow: var(--focus-primary);
+  }
+
+  .focus-success:focus {
+    box-shadow: var(--focus-success);
+  }
+
+  .focus-warning:focus {
+    box-shadow: var(--focus-warning);
+  }
+
+  /* Star Rating */
+  .star-rating {
+    color: hsl(var(--star-rating));
+  }
+
+  /* Alert Backgrounds */
+  .alert-success {
+    background-color: hsl(var(--success-light));
+    color: hsl(var(--success-text));
+  }
+
+  .alert-warning {
+    background-color: hsl(var(--warning-light));
+    color: hsl(var(--warning-text));
+  }
+
+  /* Animation Classes */
+  .animate-float {
+    animation: float 6s ease-in-out infinite;
+  }
+
+  .animate-slide-up {
+    animation: slideUp 0.6s ease-out;
+  }
+
+  .animate-fade-in {
+    animation: fadeIn 0.8s ease-out;
+  }
+
+  @keyframes float {
+    0%, 100% {
+      transform: translateY(0px);
+    }
+    50% {
+      transform: translateY(-20px);
+    }
+  }
+
+  @keyframes slideUp {
+    from {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+}
